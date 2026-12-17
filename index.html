@@ -124,6 +124,30 @@ section{padding:100px 0}
 .about-points div{display:flex;gap:10px;align-items:flex-start;background:var(--teal-50);border-radius:14px;padding:14px 16px;font-weight:500;color:var(--teal-900);line-height:1.5}
 .about-points svg{flex-shrink:0;margin-top:2px}
 
+/* ---------- Doctor ---------- */
+.doctor{background:linear-gradient(180deg,#fff 0%,var(--teal-50) 100%)}
+.doc-card{display:grid;grid-template-columns:340px 1fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.doc-side{background:linear-gradient(160deg,var(--teal-500),var(--teal-900));color:#fff;padding:44px 32px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.doc-side::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.07);top:-90px;right:-110px}
+.doc-photo{width:168px;height:168px;border-radius:50%;background:#fff;display:grid;place-items:center;border:6px solid rgba(255,255,255,.35);margin-bottom:22px;position:relative}
+.doc-photo span{font-family:"Noto Serif TC",serif;font-size:76px;font-weight:700;color:var(--teal-700);line-height:1}
+.doc-side h3{font-size:30px;letter-spacing:.2em;font-weight:700}
+.doc-side .role{color:#cdeef0;margin-top:4px;font-size:16px}
+.doc-side .badge{margin-top:18px;background:rgba(255,255,255,.16);padding:6px 16px;border-radius:999px;font-size:14px}
+.doc-body{padding:44px 48px}
+.doc-body .quote{font-family:"Noto Serif TC",serif;font-size:21px;color:var(--teal-900);line-height:1.7;padding-left:18px;border-left:4px solid var(--coral);margin-bottom:28px}
+.doc-body h4{font-size:15px;color:var(--teal-500);letter-spacing:.15em;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chips span{background:var(--teal-50);border:1px solid var(--line);color:var(--teal-900);padding:6px 16px;border-radius:999px;font-weight:500;font-size:15px}
+.doc-cols{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
+.tl{list-style:none;position:relative}
+.tl li{position:relative;padding:0 0 12px 22px;color:var(--ink);font-size:15.5px;line-height:1.6}
+.tl li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid var(--teal-500)}
+.tl li::after{content:"";position:absolute;left:5px;top:20px;bottom:0;width:1px;background:var(--line)}
+.tl li:last-child::after{display:none}
+.tl li.now::before{background:var(--teal-500)}
+.doc-note{margin-top:20px;font-size:13px;color:var(--muted)}
+
 /* ---------- Services ---------- */
 .services{background:var(--teal-50)}
 .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
@@ -235,7 +259,8 @@ footer a:hover{color:#fff}
   .menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
   .menu-btn.open span:nth-child(2){opacity:0}
   .menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-  .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
+  .hero .wrap,.about .wrap,.contact .wrap,.doc-card,.doc-cols{grid-template-columns:1fr}
+  .doc-body{padding:32px 24px}
   .hero .wrap{padding-top:56px;padding-bottom:72px}
   .hero-art{max-width:440px;margin:0 auto}
   section{padding:72px 0}
@@ -276,6 +301,7 @@ footer a:hover{color:#fff}
     <nav id="nav">
       <ul>
         <li><a href="#about">關於我們</a></li>
+        <li><a href="#doctor">醫師介紹</a></li>
         <li><a href="#services">服務項目</a></li>
         <li><a href="#process">透析流程</a></li>
         <li><a href="#tips">腎臟保健</a></li>
@@ -337,7 +363,7 @@ footer a:hover{color:#fff}
       </div>
       <div class="hero-card c2">
         <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f6e7a" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
-        <div><b>腎臟內科</b>專科醫師主治</div>
+        <div><b>湯宇碩 醫師</b>腎臟科主治醫師</div>
       </div>
     </div>
   </div>
@@ -375,6 +401,47 @@ footer a:hover{color:#fff}
         <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a9aa6" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>專業透析護理團隊</div>
         <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a9aa6" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>LINE 腎管家即時關懷</div>
         <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a9aa6" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>社區腎臟保健講座</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTOR -->
+<section class="doctor" id="doctor">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Our Doctor</span>
+      <h2 class="serif">醫師介紹</h2>
+      <p>由腎臟科主治醫師親自看診，提供專業且持續的腎臟照護。</p>
+    </div>
+    <div class="doc-card reveal">
+      <div class="doc-side">
+        <div class="doc-photo"><span>湯</span></div>
+        <h3>湯宇碩</h3>
+        <div class="role">醫師｜腎臟內科・一般內科</div>
+        <div class="badge">陽明大學醫學系畢業</div>
+      </div>
+      <div class="doc-body">
+        <p class="quote">從腎臟病的早期發現、三高控制到血液透析，與腎友和家人一起，把腎臟照顧好。</p>
+        <h4>專長</h4>
+        <div class="chips"><span>腎臟病</span><span>蛋白尿</span><span>高血壓</span><span>糖尿病</span><span>血液透析</span></div>
+        <div class="doc-cols">
+          <div>
+            <h4>學歷</h4>
+            <ul class="tl"><li class="now">陽明大學醫學系 畢業</li></ul>
+          </div>
+          <div>
+            <h4>經歷</h4>
+            <ul class="tl">
+              <li class="now">青田診所 醫師</li>
+              <li class="now">陽明交通大學附設醫院 腎臟科特約主治醫師</li>
+              <li>萬芳醫院 腎臟科總醫師</li>
+              <li>萬芳醫院 內科住院醫師</li>
+              <li>臺北榮民總醫院 內科住院醫師</li>
+            </ul>
+          </div>
+        </div>
+        <p class="doc-note">※ 門診與透析時段請來電 (03) 935-1291 或透過 LINE 腎管家洽詢。</p>
       </div>
     </div>
   </div>
@@ -541,7 +608,7 @@ footer a:hover{color:#fff}
       </div>
       <div>
         <h4>快速連結</h4>
-        <ul><li><a href="#about">關於我們</a></li><li><a href="#services">服務項目</a></li><li><a href="#process">透析流程</a></li><li><a href="#tips">腎臟保健</a></li></ul>
+        <ul><li><a href="#about">關於我們</a></li><li><a href="#doctor">醫師介紹</a></li><li><a href="#services">服務項目</a></li><li><a href="#process">透析流程</a></li><li><a href="#tips">腎臟保健</a></li></ul>
       </div>
       <div>
         <h4>追蹤我們</h4>
